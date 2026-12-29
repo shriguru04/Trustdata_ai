@@ -1,4 +1,4 @@
-# TrustAI — Data Intelligence Workspace
+# TrustAI — Data Intelligence 
 
 **An Evidence-Based Data Profiling, Quality Inspection & Natural-Language Query Platform**
 
